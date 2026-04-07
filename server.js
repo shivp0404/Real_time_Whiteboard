@@ -1,8 +1,8 @@
 require("dotenv").config()
-const app = require("./app")
+const server = require("./app")
 const port = process.env.PORT
 const startServer = ()=>{
-    app.listen(port,()=>{
+    server.listen(port,()=>{
         console.log(`Server is running in ${port}`)
     })
 }
