@@ -3,7 +3,7 @@ const rooms = {};
 const roomStrokes = {};
 
 io.on("connection", (socket) => {
-
+console.log("Socket connected")
   socket.on("join-room", ({ room, name }) => {
     socket.join(room);
     socket.room = room;

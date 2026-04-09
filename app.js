@@ -6,8 +6,9 @@ const app = express();
 const ExpressHttpServer = http.createServer(app);
 
 const io = new Server(ExpressHttpServer,{
-    cors:"*"
+    cors:process.env.FRONTEND
 }) 
+
 
 app.use(express.json());
 socket(io)
